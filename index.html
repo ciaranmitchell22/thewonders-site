@@ -147,14 +147,24 @@ HERO
 .hero-bg{
   position:absolute;
   inset:0;
-  background:
-  linear-gradient(to bottom, rgba(0,0,0,0.45), rgba(0,0,0,0.88)),
-  url('https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=1800&auto=format&fit=crop');
-
-  background-size:cover;
-  background-position:center;
-  transform:scale(1.05);
-  animation:slowZoom 18s ease-in-out infinite alternate;
+  overflow:hidden;
+  background:#000;
+}
+.hero-bg iframe{
+  position:absolute;
+  top:50%;
+  left:50%;
+  width: max(100vw, 177.78vh);
+  height: max(56.25vw, 100vh);
+  transform:translate(-50%,-50%);
+  border:0;
+  pointer-events:none;
+}
+.hero-bg::after{
+  content:'';
+  position:absolute;
+  inset:0;
+  background:linear-gradient(to bottom,rgba(0,0,0,.42),rgba(0,0,0,.72) 70%,rgba(0,0,0,.9));
 }
 
 @keyframes slowZoom{
@@ -533,7 +543,14 @@ MOBILE
 
 <section class="hero">
 
-  <div class="hero-bg"></div>
+  <div class="hero-bg" aria-hidden="true">
+    <iframe
+      src="https://www.youtube.com/embed/SaVArE4wvvw?autoplay=1&mute=1&loop=1&playlist=SaVArE4wvvw&controls=0&rel=0&playsinline=1&modestbranding=1"
+      title="The Wonders live performance background"
+      allow="autoplay; encrypted-media; picture-in-picture"
+      tabindex="-1">
+    </iframe>
+  </div>
 
   <div class="hero-content">
 
