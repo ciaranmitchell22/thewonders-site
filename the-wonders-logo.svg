@@ -5,7 +5,7 @@
  <linearGradient id="red" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e52b35"/><stop offset=".5" stop-color="#a90c19"/><stop offset="1" stop-color="#650710"/></linearGradient>
  <filter id="depth" x="-10%" y="-20%" width="120%" height="150%"><feGaussianBlur in="SourceAlpha" stdDeviation="3"/><feOffset dy="7"/><feComponentTransfer><feFuncA type="linear" slope=".8"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<rect width="1600" height="300" fill="#000"/>
+
 <g filter="url(#depth)" font-family="Arial Black,Arial,sans-serif" font-style="italic" font-weight="900" letter-spacing="-8" stroke="#333638" stroke-width="5" paint-order="stroke fill">
  <text x="38" y="207" font-size="168" fill="url(#chrome)">THE</text>
  <text x="345" y="215" font-size="190" fill="url(#red)" stroke="#858585">W</text>
