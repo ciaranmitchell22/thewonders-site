@@ -6,7 +6,7 @@
 <meta name="description" content="The Wonders are a premium wedding band in Ireland, bringing live music, ceremony entertainment and professional DJ sets to unforgettable wedding celebrations. Check availability for your date." />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <link rel="canonical" href="https://thewonders.ie/" />
-<link rel="icon" type="image/png" href="/favicon.png" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
 <title>The Wonders | Wedding Band Ireland</title>
 
@@ -41,6 +41,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
+
+ .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 
 /* =========================
 RESET
@@ -109,12 +111,8 @@ nav{
   border-bottom:1px solid rgba(255,255,255,0.05);
 }
 
-.logo{
-  font-family:'Cormorant Garamond',serif;
-  font-size:34px;
-  letter-spacing:4px;
-  color:white;
-}
+.logo img{display:block;width:230px;height:auto;max-height:54px;object-fit:contain}
+.hero-logo{display:block;width:min(88vw,850px);height:auto;margin:0 auto 30px}
 
 .nav-links{
   display:flex;
@@ -520,7 +518,7 @@ MOBILE
 
 <nav>
 
-  <div class="logo">THE WONDERS</div>
+  <a class="logo" href="/" aria-label="The Wonders home"><img src="/the-wonders-logo.svg" alt="The Wonders" /></a>
 
   <div class="nav-links">
     <a href="#about">About</a>
@@ -543,7 +541,8 @@ MOBILE
       Luxury Wedding Entertainment
     </div>
 
-    <h1>THE<br>WONDERS</h1>
+    <h1 class="visually-hidden">The Wonders</h1>
+    <img class="hero-logo" src="/the-wonders-logo.svg" alt="The Wonders wedding band" />
 
     <p>
       A premium Irish wedding band creating unforgettable live music experiences,
