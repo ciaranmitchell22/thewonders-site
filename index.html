@@ -587,6 +587,93 @@ MOBILE
 
 }
 
+
+/* =========================
+MOBILE POLISH — CLEANER, CENTRED LAYOUT
+========================= */
+@media (max-width:768px){
+  nav{
+    justify-content:center;
+    min-height:72px;
+    padding:14px 18px;
+  }
+  .logo{margin-inline:auto}
+  .logo img{
+    width:190px;
+    max-height:44px;
+    margin-inline:auto;
+  }
+  .hero{
+    height:auto;
+    min-height:100svh;
+    padding:104px 18px 132px;
+  }
+  .hero-content{
+    width:100%;
+    max-width:560px;
+    padding:18px 0;
+  }
+  .hero-sub{
+    font-size:10px;
+    line-height:1.6;
+    letter-spacing:3px;
+    margin-bottom:18px;
+  }
+  .hero-logo{
+    width:min(78vw,390px);
+    margin:0 auto 22px;
+  }
+  .hero p{
+    max-width:440px;
+    font-size:15px;
+    line-height:1.65;
+  }
+  .hero-buttons{
+    margin-top:28px;
+    gap:12px;
+    flex-direction:column;
+    align-items:center;
+  }
+  .hero-buttons .btn{
+    width:min(100%,340px);
+    padding:14px 20px;
+    font-size:14px;
+    line-height:1.4;
+  }
+  .whatsapp{
+    right:16px;
+    bottom:82px;
+    padding:9px 13px;
+    font-size:12px;
+    box-shadow:0 6px 18px rgba(0,0,0,.2);
+    z-index:997;
+  }
+  .mobile-cta{
+    padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+  }
+  .mobile-cta a{
+    max-width:560px;
+    margin:auto;
+    padding:14px 18px;
+    font-size:15px;
+  }
+  section{padding:76px 20px}
+  .section-title{
+    font-size:clamp(32px,8vw,42px);
+    line-height:1.15;
+  }
+  .section-sub{
+    font-size:15px;
+    line-height:1.7;
+    margin-bottom:36px;
+  }
+  .form-wrap{
+    padding:24px 18px;
+    border-radius:20px;
+  }
+  .card{padding:28px 24px}
+}
+
 </style>
 </head>
 
